@@ -15,4 +15,10 @@ import { IonApp, IonRouterOutlet } from '@ionic/vue';
   font-size: 20px !important;
   font-weight: bold;
 }
+
+.ion-page {
+    inset: 0;
+    display: block !important;
+    position: static !important;
+}
 </style>
