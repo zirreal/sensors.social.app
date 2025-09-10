@@ -1,0 +1,7 @@
+{
+  "name": "sensors.social",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue"
+}
