@@ -4,8 +4,9 @@
 
   <MessagePopup v-if="isMessage" @close="handlerClose" :data="state.point.measurement" />
 
-  <ion-modal :is-open="isSensor">
+  <!-- <ion-modal :is-open="isSensor" css-class="right-side-modal"> -->
     <SensorPopup
+      v-if="isSensor"
       :type="props?.type?.toLowerCase()"
       :point="state?.point"
       @modal="handlerModal"
@@ -13,7 +14,7 @@
       @history="handlerHistoryLog"
       :startTime="state?.start"
     />
-  </ion-modal>
+  <!-- </ion-modal> -->
 
   <Map
     :measuretype="props.type"
@@ -300,3 +301,26 @@ onMounted(async () => {
   instance?.proxy?.$matomo && instance.proxy.$matomo.trackPageView();
 });
 </script>
+
+<style>
+
+.right-side-modal {
+  /* these variables control the wrapper */
+  --width: 80vw;
+  --height: 100vh;
+  --border-radius: 0;
+  --max-width: none;
+  --max-height: none;
+
+  /* positioning */
+  --offset-top: 0;
+  --offset-bottom: 0;
+  --offset-start: auto;
+  --offset-end: 0;
+
+  /* kill centering */
+  --transform: none;
+}
+
+
+</style>

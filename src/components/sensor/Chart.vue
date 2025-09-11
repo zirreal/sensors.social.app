@@ -7,18 +7,6 @@
 </template>
 
 <script setup>
-/*
- * This component renders a Highcharts stockChart (spline) and supports two data modes:
- *   • Realtime mode (“realtime” provider):
- *       – Disables data grouping to show every point as it arrives.
- *       – Applies a rolling 1-hour time window on mount and as new data comes in.
- *       – Uses a watcher on props.log.length to efficiently append only new points,
- *         update existing series, remove deleted ones, and shift the x-axis window.
- *   • Remote (historical/recap) mode:
- *       – Enables Highcharts data grouping (5-minute bins) when point count exceeds threshold.
- *       – Disables the realtime logic and simply redraws the chart whenever the full log array changes.
- */
-
 import { ref, watch, onMounted, computed, nextTick } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from "vue-i18n";

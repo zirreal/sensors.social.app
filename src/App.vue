@@ -4,10 +4,10 @@ import { IonApp, IonRouterOutlet } from '@ionic/vue';
 </script>
 
 <template>
-  <ion-app>
+  <!-- <ion-app> -->
     <RouterView />
     <notifications :classes="['notify', 'vue-notification']" />
-  </ion-app>
+  <!-- </ion-app> -->
 </template>
 <style>
 
@@ -17,8 +17,7 @@ import { IonApp, IonRouterOutlet } from '@ionic/vue';
 }
 
 .ion-page {
-    inset: 0;
-    display: block !important;
-    position: static !important;
+  display: block;
+  position: relative !important;
 }
 </style>

@@ -155,7 +155,7 @@
 </template>
 
 <script setup>
-import { reactive, computed, ref, watch, watchEffect, onMounted, getCurrentInstance } from "vue";
+import { reactive, computed, ref, watch, watchEffect, onMounted, getCurrentInstance, } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { useStore } from "@/store";
 import { useI18n } from "vue-i18n";
